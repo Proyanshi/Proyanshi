@@ -30,7 +30,7 @@
 > A deep learning model that detects and classifies fish species from images.
 > Built using computer vision techniques and trained on real image data.
 
-🔗 [View Project](https://github.com/Proyanshi/fish-detector)
+🔗 [Live Demo](https://fish-detector.streamlit.app/)
 
 **Tech Stack:** Python · TensorFlow · Computer Vision · Jupyter Notebook
 
