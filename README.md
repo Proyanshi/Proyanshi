@@ -17,7 +17,7 @@
 
 ## 🙋‍♀️ About Me
 
-- 🎓 2nd year Computer Science student at **Amity University, Noida**
+- 🎓 3rd year Computer Science student at **Amity University, Noida**
 - ☁️ **Google Cloud Arcade — Diamond League** with 47,964+ points
 - 🌱 Always learning — from Cloud infrastructure to Generative AI
 - 😄 Pronouns: She/her
